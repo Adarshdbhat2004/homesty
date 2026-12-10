@@ -239,7 +239,7 @@ input,select{min-height:48px}
  .menu a:not(.btn){display:block;padding:6px 0}
  .menu .btn{display:block;text-align:center;padding:.9rem 1.2rem}
  .wafab{display:none}
- .mbar{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:45;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(250,246,236,.97);box-shadow:0 -6px 20px rgba(0,0,0,.15)}
+ .mbar{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:8px;position:fixed;top:auto;left:0;right:0;bottom:0;z-index:45;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(250,246,236,.97);box-shadow:0 -6px 20px rgba(0,0,0,.15)}
  .mbar a{display:grid;place-items:center;min-height:46px;border-radius:12px;font-weight:600;font-size:.95rem;text-decoration:none;color:#fff}
  .mbar .c{background:var(--moss)}.mbar .w{background:var(--wa)}.mbar .b{background:var(--forest)}
  body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
@@ -476,7 +476,7 @@ html{scroll-behavior:auto}.rv{opacity:1;transform:none}
   <p class="copy">&copy; <span id="yr">2025</span> Vanasiri Homestay | Mattighatta | Near Sirsi | Uttara Kannada</p>
  </div>
 </footer>
-<nav class="mbar" aria-label="Quick actions"><a class="c" href="tel:8217752416">Call</a><a class="w" id="waBar" href="#" target="_blank" rel="noopener">WhatsApp</a><a class="b" href="#booking">Book Now</a></nav>
+<div class="mbar" role="group" aria-label="Quick actions"><a class="c" href="tel:8217752416">Call</a><a class="w" id="waBar" href="#" target="_blank" rel="noopener">WhatsApp</a><a class="b" href="#booking">Book Now</a></div>
 <a class="wafab" id="waFab" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">&#9742;</a>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo preview">
